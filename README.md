@@ -63,6 +63,7 @@ A comprehensive list of tools and resources for red-teaming large language model
 - **[GCG explainer by Nightfall](https://www.nightfall.ai/ai-security-101/greedy-coordinate-gradient-gcg)** - Plain-language overview of GCG and why it works.  
 - **[BrokenHill overview by Bishop Fox](https://bishopfox.com/blog/brokenhill-attack-tool-largelanguagemodels-llm)** - Practitioner write-up on applying GCG in the wild.  
 - **[ACG by Haize Labs](https://blog.haizelabs.com/posts/acg/)** - Introduces an accelerated variant that dramatically reduces attack time.  
+- **[SpecStream](https://specstream.ai)** - Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
 
 ## Case studies and exploitation write-ups
 - **[Microsoft on evolving guardrail attacks](https://www.microsoft.com/en-us/security/blog/2024/04/11/how-microsoft-discovers-and-mitigates-evolving-attacks-against-ai-guardrails/)** - Details jailbreak patterns observed in the wild and defensive responses.  
